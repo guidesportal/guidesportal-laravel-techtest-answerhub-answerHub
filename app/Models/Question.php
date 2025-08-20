@@ -19,7 +19,7 @@ class Question extends Model
 
     public function survey(): BelongsTo
     {
-        return $this->belongsTo(Survey::class, 'title', 'survey');
+        return $this->belongsTo(Survey::class);
     }
 
     public function answers(): HasMany

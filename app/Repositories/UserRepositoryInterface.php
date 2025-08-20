@@ -13,6 +13,6 @@ interface UserRepositoryInterface
     /**
      * @return Collection<User>
      */
-    public function list(?array $with = []): Collection;
+    public function list(): Collection;
 
 }

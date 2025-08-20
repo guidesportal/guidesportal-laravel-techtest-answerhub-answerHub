@@ -12,16 +12,16 @@ interface AnswerRepositoryInterface
     /**
      * @return Collection<Answer>
      */
-    public function list(?array $with = []): Collection;
+    public function list(): Collection;
 
-    public function firstBySurveyAndQuestionId(string $survey, int $questionId): ?Answer;
+    public function firstBySurveyIdAndQuestionId(int $surveyId, int $questionId): ?Answer;
 
     /**
-     * @param string $survey
+     * @param int $surveyId
      * @param int $questionId
      * @return Collection<Answer>
      */
-    public function findBySurveyAndQuestionId(string $survey, int $questionId): Collection;
+    public function findBySurveyIdAndQuestionId(int $surveyId, int $questionId): Collection;
 
     public function create(array $answerData): ?Answer;
 }

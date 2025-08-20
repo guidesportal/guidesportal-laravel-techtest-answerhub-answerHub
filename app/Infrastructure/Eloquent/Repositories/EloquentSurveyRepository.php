@@ -8,13 +8,13 @@ use Illuminate\Support\Collection;
 
 class EloquentSurveyRepository implements SurveyRepositoryInterface
 {
-    public function find(string $title): ?Survey
+    public function find(int $id): ?Survey
     {
-        return Survey::find($title);
+        return Survey::find($id);
     }
 
-    public function list(?array $with = []): Collection
+    public function list(): Collection
     {
-        return collect(Survey::with($with)->where('is_active', true)->get());
+        return collect(Survey::query()->where('is_active', true)->get());
     }
 }

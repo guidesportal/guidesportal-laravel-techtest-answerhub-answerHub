@@ -3,6 +3,7 @@
 namespace App\Infrastructure\Eloquent\Repositories;
 
 use App\Models\Question;
+use App\Models\Survey;
 use App\Repositories\QuestionRepositoryInterface;
 use Illuminate\Support\Collection;
 
@@ -13,14 +14,9 @@ class EloquentQuestionRepository implements QuestionRepositoryInterface
         return Question::find($id);
     }
 
-    public function list(?array $with = []): Collection
+    public function list(): Collection
     {
-        return collect(Question::with($with)->get());
+        return collect(Question::all());
     }
 
-    public function firstBySurveyAndQuestionId(string $survey, int $questionId): ?Question
-    {
-        $question = $this->find($questionId);
-        return ($question->survey === $survey) ? $question : null;
-    }
 }

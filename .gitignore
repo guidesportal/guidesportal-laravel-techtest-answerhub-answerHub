@@ -24,11 +24,3 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /.ash_history
-/.migrated
-/.installed
-/.php-cs-fixer.cache
-/.seeded
-/.composer/cache/*
-/.composer/cache/.htaccess
-/.composer/.htaccess
-/.config/*

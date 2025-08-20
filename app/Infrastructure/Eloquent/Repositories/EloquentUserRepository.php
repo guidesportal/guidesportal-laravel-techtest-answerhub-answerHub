@@ -18,9 +18,9 @@ class EloquentUserRepository implements UserRepositoryInterface
         return User::query()->where('email', $email)->first();
     }
 
-    public function list(?array $with = []): Collection
+    public function list(): Collection
     {
-        return collect(User::with($with)->get());
+        return collect(User::all());
     }
 
 }

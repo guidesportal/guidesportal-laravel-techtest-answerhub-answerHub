@@ -7,11 +7,11 @@ use Illuminate\Support\Collection;
 
 interface SurveyRepositoryInterface
 {
-    public function find(string $title): ?Survey;
+    public function find(int $id): ?Survey;
 
     /**
      * @return Collection<Survey>
      */
-    public function list(?array $with = []): Collection;
+    public function list(): Collection;
 
 }
