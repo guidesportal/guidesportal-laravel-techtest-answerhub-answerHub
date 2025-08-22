@@ -17,3 +17,9 @@ hidrate:
 
 fix:
 	docker exec -it answer_hub-app php vendor/bin/php-cs-fixer fix
+
+clear:
+	docker exec -it answer_hub-app php artisan config:clear
+	docker exec -it answer_hub-app php artisan cache:clear
+	docker exec -it answer_hub-app php artisan route:clear
+	docker exec -it answer_hub-app php artisan view:clear
