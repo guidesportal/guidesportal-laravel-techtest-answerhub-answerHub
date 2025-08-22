@@ -14,3 +14,6 @@ test:
 
 hidrate:
 	docker compose run --rm app php artisan migrate:fresh
+
+fix:
+	docker exec -it answer_hub-app php vendor/bin/php-cs-fixer fix

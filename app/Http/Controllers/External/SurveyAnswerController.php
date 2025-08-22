@@ -10,7 +10,8 @@ final class SurveyAnswerController
 {
     public function __construct(
         private SurveyAnswerServiceInterface $service
-    ) {}
+    ) {
+    }
 
     public function systemA(Request $request): JsonResponse
     {

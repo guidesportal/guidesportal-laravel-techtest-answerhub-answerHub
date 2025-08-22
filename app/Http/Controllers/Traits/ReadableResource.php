@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers\Traits;
 
-Trait ReadableResource
+trait ReadableResource
 {
     public function index(): \Illuminate\Http\JsonResponse
     {
